@@ -1,0 +1,65 @@
+{
+  "name": "Keliran drawing-to-quotation checklist",
+  "version": "0.1",
+  "date": "2026-12-11",
+  "source": "https://keliran.com/en/guides/rfq-checklist",
+  "license": "CC-BY-4.0",
+  "note": "Every field is free text; write \"please advise\" when unknown. Field keys match the keliran.com enquiry form.",
+  "requestType": ["quotation", "manufacturability", "sample"],
+  "common": {
+    "drawingRevision": "Drawing number, revision and units",
+    "productType": "Product type",
+    "dimensions": "Critical dimensions",
+    "tolerance": "Tolerances",
+    "application": "Application and mating components",
+    "tempMin": "Minimum operating temperature",
+    "tempMax": "Maximum operating temperature",
+    "environment": "Environment: outdoor, UV, oil, chemicals, cleaning agents, dust",
+    "quantity": "Actual order quantity",
+    "annualEstimate": "Annual estimate, if known",
+    "destination": "Delivery destination",
+    "incoterm": "Preferred Incoterm",
+    "targetDelivery": "Target delivery date",
+    "targetPrice": "Target price, if any",
+    "sampleQty": "Sample quantity"
+  },
+  "sealing": {
+    "profileType": "Profile type",
+    "gapMin": "Gap to seal, minimum",
+    "gapMax": "Gap to seal, maximum",
+    "panelThickness": "Panel or flange thickness",
+    "material": "Material grade or request for advice",
+    "hardnessOrDensity": "Hardness or density",
+    "targetRating": "Target enclosure rating (validated on the assembled enclosure)",
+    "mounting": "Mounting: groove, push-on, adhesive backing, clip",
+    "jointMethod": "Joint method: open ends, spliced, moulded corners, frame"
+  },
+  "brushes": {
+    "length": "Overall length",
+    "overallHeight": "Overall height",
+    "trimLength": "Trim length",
+    "channelShape": "Backing channel shape",
+    "channelMaterial": "Backing channel material",
+    "backingHeight": "Backing height",
+    "backingWidth": "Backing width",
+    "filamentMaterial": "Filament material",
+    "filamentDiameter": "Filament diameter",
+    "density": "Filament density",
+    "forming": "Straight or formed (curve, radius)",
+    "holderNeeded": "Holder needed",
+    "holderShape": "Holder shape",
+    "holderMaterial": "Holder material",
+    "contactConditions": "Contact conditions: what the brush touches, speed, wear"
+  },
+  "approval": [
+    "Sample quantity, inspection method and evidence required",
+    "Person who approves the sample",
+    "Qualification or regulatory requirements, identified before requesting a quote"
+  ],
+  "repeatSupply": [
+    "Packing format and batch labels",
+    "Revision control and change notification",
+    "Handling requirements",
+    "Reference sample kept where appropriate"
+  ]
+}
