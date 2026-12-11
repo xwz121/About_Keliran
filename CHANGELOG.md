@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-11
+
+- README company details: Keliran Ltd (England and Wales, company number 15698503) operates Keliran; registered office added, in line with keliran.com.
+
 ## 0.1 — 2026-12-11
 
 - Company overview (README) in line with keliran.com.

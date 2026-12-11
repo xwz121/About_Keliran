@@ -46,6 +46,8 @@ keliran.com when reusing it.
 
 - Quotations: send a drawing, sample photo or dimensions through the website
   RFQ form or by email to contact@keliran.com.
-- Operator: 上海柯立然科技有限公司 (Shanghai, China)
-- UK company: Keliran LTD, registered in England and Wales, no. 15698503
+- Operator: Keliran Ltd, a company registered in England and Wales
+  (company number 15698503). Registered office: 483 Green Lanes, London,
+  England, N13 4BS. Keliran is a trading and supply-coordination company,
+  not a manufacturer.
 - Company details: https://keliran.com/en/legal?utm_source=github&utm_medium=referral&utm_campaign=about_keliran&utm_content=legal
